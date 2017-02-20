@@ -1,3 +1,6 @@
 * [[Home|Home]]
-* How to Use
+* Administration
     * [[Sections|Sections]]
+    * [[Users|Users]]
+    * [[Articles|Articles]]
+    * [[Categories|Categories]]
