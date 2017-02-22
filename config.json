@@ -1,0 +1,9 @@
+{
+    "title": "ReturButikenOnline",
+    "tagline": "System for pubishing products",
+    "author": "Jonathan Timmerlid, Daniel Ögren",
+    "ignore": {
+        "files": ["_Sidebar.md"]
+    },
+    "languages": { "en": "English", "sv": "Swedish" }
+}
